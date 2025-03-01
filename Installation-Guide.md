@@ -18,7 +18,8 @@ npm install body-parser
 npm install express  
 npm install bcrypt express-session  
 npm install mongodb  
-npm install mongoose 
+npm install mongoose
+npm install node-cron
 ```
 
 These dependencies are essential for the website to function correctly. Missing any of them will prevent the application from running.
